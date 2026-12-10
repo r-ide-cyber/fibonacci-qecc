@@ -1,0 +1,2 @@
+pair_id,seed_0,seed_1,seed_length,k0,k1,adjacent_swap_valid,same_composition,cyclic_inequivalent,cross_swap_01,cross_swap_10,self_swap_0,self_swap_1,paper_seed_condition
+L06_W03_P0001,000111,010101,6,3,3,True,True,True,False,False,False,False,True

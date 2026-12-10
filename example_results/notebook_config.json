@@ -1,0 +1,37 @@
+{
+  "SEED_0": "000111",
+  "SEED_1": "010101",
+  "PAIR_ID": "L06_W03_P0001",
+  "EXTRA_SEED_PAIRS": [],
+  "INFLATION_LIST": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "WINDOW_SIZE_LIST": [
+    20,
+    30,
+    50
+  ],
+  "ERASURE_SIZE_LIST": [
+    1,
+    5,
+    10
+  ],
+  "MAX_EXACT_PATTERNS": 50,
+  "NUM_RANDOM_SAMPLES": 100,
+  "RANDOM_SEED": 42,
+  "SAVE_RESULTS": true,
+  "SAVE_FIGURES": true,
+  "OUTPUT_DIR": "example_results",
+  "DETAIL_MODE": "all",
+  "DETAIL_MEMORY_LIMIT": 2000,
+  "DETAIL_REPRESENTATIVE_LIMIT": 100,
+  "BENCHMARK_PATTERNS": 100,
+  "MAX_ESTIMATED_SECONDS": 600,
+  "RUN_FULL_ANALYSIS": true
+}
