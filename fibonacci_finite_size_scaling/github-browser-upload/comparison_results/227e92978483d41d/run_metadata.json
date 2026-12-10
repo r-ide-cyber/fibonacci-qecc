@@ -1,0 +1,80 @@
+{
+  "config": {
+    "SEED_0": "000111",
+    "SEED_1": "010101",
+    "PAIR_ID": "L06_W03_P0001",
+    "EXTRA_SEED_PAIRS": [],
+    "INFLATION_LIST": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "WINDOW_SIZE_LIST": [
+      20,
+      30,
+      40,
+      50
+    ],
+    "ERASURE_SIZE_LIST": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "MAX_EXACT_PATTERNS": 100000,
+    "NUM_RANDOM_SAMPLES": 10000,
+    "RANDOM_SEED": 42,
+    "SAVE_RESULTS": true,
+    "SAVE_FIGURES": true,
+    "DETAIL_MODE": "failures",
+    "DETAIL_MEMORY_LIMIT": 2000,
+    "DETAIL_REPRESENTATIVE_LIMIT": 100,
+    "BENCHMARK_PATTERNS": 100,
+    "BENCHMARK_SAFETY_FACTOR": 1.5,
+    "MAX_ESTIMATED_SECONDS": 600,
+    "RUN_FULL_ANALYSIS": true,
+    "OUTPUT_DIR": "results"
+  },
+  "estimated_seconds": 201.87496073058708,
+  "preflight_seconds": 0.891444250009954,
+  "elapsed_seconds": 132.76338079106063,
+  "config_fingerprint": "aaa3866235ba9e2b9cbf34cdbaa6b3c98d669ffd1df8985f5125696b5b4ea078",
+  "distinct_scope_jobs": 114,
+  "reference_dir": "example_results",
+  "sampling": "IID uniform m-subsets with replacement across trials; seed:domain:m",
+  "evidence": "Failure witnesses evaluated separately and excluded from trial counts",
+  "source_sha256": {
+    "erasure_comparison.py": "5a3853c9642fcea8b7f6c1421c429c416ca5a8fa8c9bd0d1f5ce3e7267c4b3c5",
+    "recoverability_kl.py": "a0d592e6b01a7eee67d70679bfdedfb918dd58a61ee03b76accd41fe5ad9c0b1",
+    "legacy_functions.py": "2eebd80bde75a6ef61526006fcfe00ef82dbc800362427d00453d6afa769b17b"
+  },
+  "refine_limit": 250000,
+  "refinement_elapsed_seconds": 32.292010207427666,
+  "snapshot_key": "227e92978483d41de565351dff7fa3e8c6245b3342195561db64885bffc11ab1",
+  "files": {
+    "rates.csv": "1728a2df0f9f773053f93617204f6dc964bf9fee285b508d8af9edf57c807b12",
+    "comparison.csv": "e1208c1e69108288df3ee9fc6fe06e16a255e8595e441ac6c1dc20303d1336a7",
+    "lmax.csv": "2a20f9a851a62935b9359dab5926f54a072693cdf6bf1e5bcf0555682cd6af1f",
+    "windows.csv": "3c749c2f3911f77826b36e9b4d51f94fc08fba01dcba1eaec92d0147fbfa6a25",
+    "benchmark.csv": "8adfccf462c7861d03a4283bf4640f63ae31ddf4dc4d76a7c7e4a7e30fbeae1b",
+    "validation.csv": "ef2bbfffbe05f5dc53df7de9f0963a8e2e0faa33db1a8bbc0a8d7ffd8f71d981",
+    "size_table.csv": "abc2e75eba76b307ecf12f9ce706a585067ba21467ea5ceebc2bd4e121c8b234",
+    "refinement.csv": "91e6cd6fe4cfaaa54804b5c426d2978e9f4f6018bb7330157bf91f54363e328e",
+    "bounds.csv": "702d686396b967384148efd237599204e6e19afd29bb1344a78f26816fb91adf",
+    "thresholds.csv": "3cabc83fee3074ade012c993e9cbbf5490e0ba3cc61618e0ad54fbe7f026284d",
+    "evidence.csv": "d0c527e24fed7a64d035c29ed450ce0a8708db07a6b6e705417ac66b51374b5d"
+  },
+  "analysis_sources": {
+    "erasure_comparison.py": "5a3853c9642fcea8b7f6c1421c429c416ca5a8fa8c9bd0d1f5ce3e7267c4b3c5",
+    "comparison_reporting.py": "e25764b0d5403a2205ff93b615c3802025121ab56812ebfefb3e6b34795d099a",
+    "comparison_refinement.py": "caaa07fa6a70ce61aa5bef50cda91625ebbab5fa598ca8074ff2e8b99f92e7ff",
+    "finite_size_scaling.py": "f3d93b039a5dd03dfe40da32e2efb102e2bb37a053edc0af4e1d702afbf0e64d",
+    "recoverability_kl.py": "a0d592e6b01a7eee67d70679bfdedfb918dd58a61ee03b76accd41fe5ad9c0b1",
+    "legacy_functions.py": "2eebd80bde75a6ef61526006fcfe00ef82dbc800362427d00453d6afa769b17b",
+    "theory.py": "d09e8c0692902b9cfb8002681b85e7e8967e521e247662e0cc9727165dc527cb"
+  }
+}

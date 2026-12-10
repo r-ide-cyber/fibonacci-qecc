@@ -1,0 +1,7 @@
+seed_0,seed_1,inflation_n,N,pair_id,L_max,first_failing_length,L_theory,theory_guarantee_applicable,bisection_trials,ring_witness_size,ring_witness_absolute,contiguous_failure_witness_relative,ring_guaranteed_m_lower_bound
+000111,010101,5,63,L06_W03_P0001,17,18,9,True,10,2,"[0, 20]","[0, 1, 8, 9, 16, 17]",1
+000111,010101,6,102,L06_W03_P0001,27,28,14,True,10,2,"[0, 33]","[0, 1, 13, 14, 26, 27]",1
+000111,010101,7,165,L06_W03_P0001,43,44,22,True,12,2,"[0, 54]","[0, 1, 21, 22, 42, 43]",1
+000111,010101,8,267,L06_W03_P0001,69,70,35,True,14,2,"[0, 88]","[0, 1, 34, 35, 68, 69]",1
+000111,010101,9,432,L06_W03_P0001,111,112,56,True,14,2,"[0, 143]","[0, 1, 55, 56, 110, 111]",1
+000111,010101,10,699,L06_W03_P0001,179,180,90,True,16,2,"[0, 232]","[0, 1, 89, 90, 178, 179]",1
