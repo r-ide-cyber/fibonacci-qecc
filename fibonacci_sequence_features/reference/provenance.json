@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_results/performance.csv",
+      "copied_as": "single_performance.csv",
+      "sha256": "a77cc91c50e325cab77bc45da4a9836f1bb39de983702a3a7f6ded41d6c5e1e9"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_results/erasure_detail.csv",
+      "copied_as": "single_patterns.csv",
+      "sha256": "9079d75d567dfc9f953523f4a5ff2cc596ad612adbeff8508dcb5530ae4edb11"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_results/summary.csv",
+      "copied_as": "single_collision.csv",
+      "sha256": "be24677e67795976c872f0ff0b03fab7dab0362df84c5e1639aa6f2c086ebe1f"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_results/expected_collisions.csv",
+      "copied_as": "single_expected.csv",
+      "sha256": "bab1184c3cb816cb52fcf4471086615f0ea476e4a0e93971ec83bf03d24783f7"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_multi_pair/performance.csv",
+      "copied_as": "multi_performance.csv",
+      "sha256": "677b9b91abdf1596d35d9d399ea0b6c57e42d2f2bfd19b59475b7a0faf021220"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_multi_pair/erasure_detail.csv",
+      "copied_as": "multi_patterns.csv",
+      "sha256": "5619450b46c1543d7e24bc56a16d09b227654fb07dbcfe6585bf05d5e9874248"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_multi_pair/summary.csv",
+      "copied_as": "multi_collision.csv",
+      "sha256": "40a339030c9a48bc1003f5615b896e0e33e9f40c156601c6413b9e541f1e6a50"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_multi_pair/expected_collisions.csv",
+      "copied_as": "multi_expected.csv",
+      "sha256": "5c5b7158b301ef00f53cf3d52a175dffb1998864b99a1ec526cc0fdbdf5395f2"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_multi_pair/config.json",
+      "copied_as": "multi_config.json",
+      "sha256": "16fa2783fbfcc78e3ac5add76e5a0b1301fa5916e4b9984e4f2f711f4c4e1723"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/example_results/config.json",
+      "copied_as": "single_config.json",
+      "sha256": "18c77134553932c4172d9459b0be91f67b3f4993998c1f4fdf18f31dfae39b83"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci-2/outputs/fibonacci_collision_analysis/reference/legacy_functions.py",
+      "copied_as": "legacy_functions.py",
+      "sha256": "2eebd80bde75a6ef61526006fcfe00ef82dbc800362427d00453d6afa769b17b"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-06/files-pasted-by-the-user-fibonacci-3/outputs/fibonacci_finite_size_scaling/example_results/finite_size_summary.csv",
+      "copied_as": "finite_size_summary.csv",
+      "sha256": "727a3dc6f2523711f2a8496fdf46c2533c3e010ee55e6dcbe91d90b748b3fba2"
+    },
+    {
+      "source": "/Users/ideryuito/Documents/Codex/2026-10-07/files-pasted-by-the-user-fibonacci/outputs/example_results/logical_leakage_summary.csv",
+      "copied_as": "logical_leakage_summary.csv",
+      "sha256": "b77d006537cf8e71df41c7f3f35815052b414d7bee4f9a6681afcf8e93a62987"
+    }
+  ],
+  "paper": "https://arxiv.org/html/2311.13040v2#A5.SS1",
+  "substitution": {
+    "0": "1",
+    "1": "10"
+  },
+  "note": "Existing CSV values copied unchanged. No performance metrics recomputed."
+}

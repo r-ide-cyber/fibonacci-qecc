@@ -1,0 +1,82 @@
+{
+  "SEED_0": "000111",
+  "SEED_1": "010101",
+  "PAIR_ID": "L06_W03_P0001",
+  "INFLATION_LIST": [
+    0,
+    1,
+    2
+  ],
+  "ERASURE_DOMAIN_MODE": "full_ring",
+  "WINDOW_SIZE_LIST": [
+    20,
+    30,
+    50
+  ],
+  "ERASURE_SIZE_LIST": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "MAX_EXACT_PATTERNS": 200,
+  "NUM_RANDOM_SAMPLES": 120,
+  "RANDOM_SEED": 42,
+  "TOP_K_DANGEROUS_SUPPORTS": 20,
+  "SAVE_RESULTS": true,
+  "SAVE_FIGURES": true,
+  "LOGICAL_PAIRS": [
+    {
+      "pair_id": "L08_W04_P0001",
+      "seed_0": "00001111",
+      "seed_1": "00011011"
+    },
+    {
+      "pair_id": "L08_W04_P0002",
+      "seed_0": "00001111",
+      "seed_1": "00100111"
+    },
+    {
+      "pair_id": "L08_W04_P0003",
+      "seed_0": "00001111",
+      "seed_1": "00101011"
+    },
+    {
+      "pair_id": "L08_W04_P0004",
+      "seed_0": "00001111",
+      "seed_1": "00101101"
+    },
+    {
+      "pair_id": "L08_W04_P0005",
+      "seed_0": "00001111",
+      "seed_1": "00110011"
+    },
+    {
+      "pair_id": "L08_W04_P0006",
+      "seed_0": "00001111",
+      "seed_1": "00110101"
+    },
+    {
+      "pair_id": "L08_W04_P0007",
+      "seed_0": "00001111",
+      "seed_1": "01010101"
+    }
+  ],
+  "WINDOW_START": 0,
+  "LOW_WEIGHT_MAX": 4,
+  "LARGE_SPAN_MIN": null,
+  "LARGE_SPAN_FRACTION": 0.5,
+  "HIGH_RATE_THRESHOLD": 0.8,
+  "LOW_RATE_THRESHOLD": 0.2,
+  "STORE_PAIR_DETAILS": false,
+  "INCLUDE_ALL_SUPPORT_POSITIONS": false,
+  "SAVE_COLLISION_PROFILES": false,
+  "COMPUTE_LEAKAGE": false,
+  "MAX_LEAKAGE_DIM": 256,
+  "MAX_DETAIL_ROWS": 1000000,
+  "VALIDATE_SUPPORT_PATTERNS": 3,
+  "RUN_FULL_ANALYSIS": true,
+  "OUTPUT_DIR": "example_multi_pair",
+  "MAX_PLOT_GROUPS": 2
+}
