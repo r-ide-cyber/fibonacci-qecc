@@ -1,0 +1,10 @@
+window_size,erasure_size,total_possible_patterns,number_of_patterns,calculation_mode,contiguous_patterns
+20,1,20,20,exact,20
+20,5,15504,100,sampled,16
+20,10,184756,100,sampled,11
+30,1,30,30,exact,30
+30,5,142506,100,sampled,26
+30,10,30045015,100,sampled,21
+50,1,50,50,exact,50
+50,5,2118760,100,sampled,46
+50,10,10272278170,100,sampled,41

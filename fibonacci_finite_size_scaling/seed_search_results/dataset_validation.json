@@ -1,0 +1,29 @@
+{
+  "search_rows": 418781,
+  "rows_by_n": {
+    "5": 139587,
+    "7": 139587,
+    "6": 139587,
+    "8": 5,
+    "9": 5,
+    "10": 5,
+    "11": 5
+  },
+  "controls": 5,
+  "complete_boundary_series": 35,
+  "certified_widths": 28815,
+  "unresolved_widths": 0,
+  "independently_rechecked_candidate_boundaries": 100,
+  "random_seed": 20261210,
+  "reference_kl_calls": 200,
+  "spot_check_start": "N - 2 (wrap around seam)",
+  "max_fraction_within_250": {
+    "fraction": "101/238",
+    "N": 238,
+    "L": 101,
+    "a": "00101011001101",
+    "b": "00101101010011",
+    "n": 6,
+    "ties": 2
+  }
+}

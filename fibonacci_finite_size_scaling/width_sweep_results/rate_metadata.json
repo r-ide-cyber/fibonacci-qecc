@@ -1,0 +1,56 @@
+{
+  "seed_0": "000111",
+  "seed_1": "010101",
+  "depths": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "widths": [
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "erasures": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "always_include_full_window": true,
+  "samples_per_estimate": 10000,
+  "exact_limit": 100000,
+  "random_seed": 42,
+  "pattern_stream": "uniform independent m-subsets with replacement across trials; Random(seed:W:m)",
+  "evidence_coordinates": "zero-based window relative positions, window starts at 0 on ring",
+  "trial_counts": "proof rows use 0 trials and blank successes; exact_successes counts population",
+  "direct_trial_kl_calls": "remaining patterns sent to LogicalPair.evaluate after exact inclusion shortcuts",
+  "bounds_sha256": "ece220edc16a2131e5ef164eae99a3e0bbed884fd8edda19becc607fd8d5c3d0",
+  "method_counts": {
+    "whole_window": 220,
+    "sampled": 115,
+    "guaranteed_subsets": 33,
+    "disjoint_failures": 31,
+    "whole_window_failure": 23,
+    "pair_distances": 18
+  },
+  "number_of_valid_cells": 440
+}

@@ -1,0 +1,94 @@
+{
+  "validated_at": "2026-12-10T10:46:16.981977+00:00",
+  "notebooks": [
+    {
+      "file": "fibonacci_finite_size_scaling.ipynb",
+      "cells": 72,
+      "executed_code_cells": 33,
+      "errors": 0,
+      "embedded_figures": 16
+    },
+    {
+      "file": "fibonacci_finite_size_scaling_example.ipynb",
+      "cells": 48,
+      "executed_code_cells": 21,
+      "errors": 0,
+      "embedded_figures": 15
+    }
+  ],
+  "tests_run": 31,
+  "test_failures": 0,
+  "test_errors": 0,
+  "example_patterns": 6340,
+  "example_summary_rows": 60,
+  "example_small_validation_patterns": 64,
+  "example_translation_cases": 240,
+  "figures_png": 15,
+  "figures_svg": 15,
+  "main_production_run": false,
+  "relative_patterns_shared_across_N": true,
+  "theory_consistent": true,
+  "unchanged_baseline_functions": true,
+  "execution_method": "IPython in-process; rich outputs captured; no network kernel sockets",
+  "comparison": {
+    "rates": 114,
+    "comparison_cells": 84,
+    "sampled_trials": 530000,
+    "representative_shape_checks": 239503,
+    "previous_m10_samples_replayed": 600,
+    "figures_png": 5,
+    "figures_svg": 5,
+    "fully_certified_bounds": 30,
+    "main_comparison_run": true,
+    "fresh_compute_notebook_smoke_test": true
+  },
+  "main_production_run_scope": "Original sections 1–25 only; sections 26–32 were executed.",
+  "width_sweep": {
+    "rate_cells": 440,
+    "exact_rates": 325,
+    "sampled_rates": 115,
+    "sampled_trials": 1150000,
+    "certified_widths": 1728,
+    "figures_png": 9,
+    "figures_svg": 9,
+    "matched_prior_rate_cells": 84,
+    "matching_sample_streams": 20,
+    "all_saved_witnesses_rechecked": true,
+    "fully_executed_sections": "29–32"
+  },
+  "seed_search": {
+    "search_rows": 418781,
+    "rows_by_n": {
+      "5": 139587,
+      "7": 139587,
+      "6": 139587,
+      "8": 5,
+      "9": 5,
+      "10": 5,
+      "11": 5
+    },
+    "controls": 5,
+    "complete_boundary_series": 35,
+    "certified_widths": 28815,
+    "unresolved_widths": 0,
+    "independently_rechecked_candidate_boundaries": 100,
+    "random_seed": 20261210,
+    "reference_kl_calls": 200,
+    "spot_check_start": "N - 2 (wrap around seam)",
+    "max_fraction_within_250": {
+      "fraction": "101/238",
+      "N": 238,
+      "L": 101,
+      "a": "00101011001101",
+      "b": "00101101010011",
+      "n": 6,
+      "ties": 2
+    },
+    "fully_executed_sections": "33–35",
+    "original_cells_preserved": 64,
+    "notebook_smoke_code_cells": 33,
+    "fast_KL_width_checks": 815,
+    "figures_png": 9,
+    "figures_svg": 9
+  }
+}

@@ -1,0 +1,31 @@
+pair_id,seed_0,seed_1,inflation_n,N,scope,window_size,subset_domain_size,L_max,m100_lower,m100_upper,m100_exact,lower_basis,upper_basis
+L06_W03_P0001,000111,010101,5,63,ring,,63,17,1,1,1,one site and cyclic translation,ring size 63: verified failure size 2
+L06_W03_P0001,000111,010101,5,63,win,20,20,17,5,5,5,verified window lower bound,win size 20: verified failure size 6
+L06_W03_P0001,000111,010101,5,63,win,30,30,17,1,1,1,one site and cyclic translation,win size 30: verified failure size 2
+L06_W03_P0001,000111,010101,5,63,win,40,40,17,1,1,1,one site and cyclic translation,win size 30: verified failure size 2
+L06_W03_P0001,000111,010101,5,63,win,50,50,17,1,1,1,one site and cyclic translation,win size 30: verified failure size 2
+L06_W03_P0001,000111,010101,6,102,ring,,102,27,1,1,1,one site and cyclic translation,ring size 102: verified failure size 2
+L06_W03_P0001,000111,010101,6,102,win,20,20,27,20,20,20,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,6,102,win,30,30,27,5,5,5,verified window lower bound,win size 30: verified failure size 6
+L06_W03_P0001,000111,010101,6,102,win,40,40,27,1,1,1,one site and cyclic translation,win size 40: verified failure size 2
+L06_W03_P0001,000111,010101,6,102,win,50,50,27,1,1,1,one site and cyclic translation,win size 40: verified failure size 2
+L06_W03_P0001,000111,010101,7,165,ring,,165,43,1,1,1,one site and cyclic translation,ring size 165: verified failure size 2
+L06_W03_P0001,000111,010101,7,165,win,20,20,43,20,20,20,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,7,165,win,30,30,43,30,30,30,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,7,165,win,40,40,43,40,40,40,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,7,165,win,50,50,43,5,5,5,verified window lower bound,win size 50: verified failure size 6
+L06_W03_P0001,000111,010101,8,267,ring,,267,69,1,1,1,one site and cyclic translation,ring size 267: verified failure size 2
+L06_W03_P0001,000111,010101,8,267,win,20,20,69,20,20,20,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,8,267,win,30,30,69,30,30,30,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,8,267,win,40,40,69,40,40,40,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,8,267,win,50,50,69,50,50,50,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,9,432,ring,,432,111,1,1,1,one site and cyclic translation,ring size 432: verified failure size 2
+L06_W03_P0001,000111,010101,9,432,win,20,20,111,20,20,20,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,9,432,win,30,30,111,30,30,30,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,9,432,win,40,40,111,40,40,40,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,9,432,win,50,50,111,50,50,50,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,10,699,ring,,699,179,1,1,1,one site and cyclic translation,ring size 699: verified failure size 2
+L06_W03_P0001,000111,010101,10,699,win,20,20,179,20,20,20,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,10,699,win,30,30,179,30,30,30,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,10,699,win,40,40,179,40,40,40,maximal correctable interval,domain size
+L06_W03_P0001,000111,010101,10,699,win,50,50,179,50,50,50,maximal correctable interval,domain size

@@ -1,0 +1,62 @@
+{
+  "config": {
+    "SEED_0": "000111",
+    "SEED_1": "010101",
+    "PAIR_ID": "L06_W03_P0001",
+    "EXTRA_SEED_PAIRS": [],
+    "INFLATION_LIST": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "WINDOW_SIZE_LIST": [
+      20,
+      30,
+      50
+    ],
+    "ERASURE_SIZE_LIST": [
+      1,
+      5,
+      10
+    ],
+    "MAX_EXACT_PATTERNS": 50,
+    "NUM_RANDOM_SAMPLES": 100,
+    "RANDOM_SEED": 42,
+    "SAVE_RESULTS": true,
+    "SAVE_FIGURES": true,
+    "DETAIL_MODE": "all",
+    "DETAIL_MEMORY_LIMIT": 2000,
+    "DETAIL_REPRESENTATIVE_LIMIT": 100,
+    "BENCHMARK_PATTERNS": 100,
+    "BENCHMARK_SAFETY_FACTOR": 1.5,
+    "MAX_ESTIMATED_SECONDS": 600,
+    "RUN_FULL_ANALYSIS": true,
+    "OUTPUT_DIR": "example_results"
+  },
+  "config_fingerprint": "9173a4d6d5f8892c634142fce9b76afed57a2c73834c383a9245699148843940",
+  "python_version": "3.12.14",
+  "pandas_version": "2.2.3",
+  "elapsed_seconds": 1.8622256249655038,
+  "estimated_seconds": 2.5986914281630966,
+  "evaluated_patterns": 6340,
+  "selected_detail_rows": 6340,
+  "retained_detail_rows": 2000,
+  "detail_memory_truncated": true,
+  "detail_selection": "all",
+  "summary_uses_all_patterns": true,
+  "representative_selection": "first rows in deterministic pair/W/m/N/type/pattern traversal",
+  "detail_disk_complete_for_selection": true,
+  "sampling": "independent uniform subsets with replacement; duplicates retained; seed excludes N and pair",
+  "paired_standard_error": "sample standard error of paired trial differences; no asymptotic extrapolation",
+  "window_end": "inclusive; site zero at left; periodic ring",
+  "threshold": "minimum within tested sizes; sampled observed success does not prove all subsets",
+  "source_sha256": {
+    "finite_size_scaling.py": "f3d93b039a5dd03dfe40da32e2efb102e2bb37a053edc0af4e1d702afbf0e64d",
+    "recoverability_kl.py": "a0d592e6b01a7eee67d70679bfdedfb918dd58a61ee03b76accd41fe5ad9c0b1",
+    "legacy_functions.py": "2eebd80bde75a6ef61526006fcfe00ef82dbc800362427d00453d6afa769b17b"
+  }
+}
